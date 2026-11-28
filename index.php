@@ -11,7 +11,7 @@ mkdir('assignment');
 mkdir('data/id');
 mkdir('data/txt');
 mkdir('data/api');
-$API_KEY= '7608325912:AAEeSgQszEpWf2WErgQL0YQ34x7wWzDGV_4';
+$API_KEY= '9187476065:AAEof_Jkp-7Xjg5HQG6qOPcPgTkmoDYQVNw';
 define('API_KEY',$API_KEY);
 echo file_get_contents("https://api.telegram.org/bot" . API_KEY . "/setwebhook?url=" . $_SERVER['SERVER_NAME'] . "" . $_SERVER['SCRIPT_NAME']);
 function bot($method,$datas=[]){
